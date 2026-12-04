@@ -6,6 +6,7 @@ My daily Leetcode solution in c++ with problem explanations and optimized approa
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0229-majority-element-ii](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0229-majority-element-ii/) | Medium |
 | [0989-add-to-array-form-of-integer](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -19,4 +20,20 @@ My daily Leetcode solution in c++ with problem explanations and optimized approa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3884-first-matching-character-from-both-ends](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+## Hash Table
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0229-majority-element-ii](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0229-majority-element-ii/) | Medium |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0229-majority-element-ii](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0229-majority-element-ii/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0229-majority-element-ii](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0229-majority-element-ii/) | Medium |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0229-majority-element-ii](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0229-majority-element-ii/) | Medium |
 <!---LeetCode Topics End-->
