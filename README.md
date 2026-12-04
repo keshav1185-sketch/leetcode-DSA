@@ -11,4 +11,12 @@ My daily Leetcode solution in c++ with problem explanations and optimized approa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0989-add-to-array-form-of-integer](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0989-add-to-array-form-of-integer/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3884-first-matching-character-from-both-ends](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 <!---LeetCode Topics End-->
