@@ -6,6 +6,7 @@ My daily Leetcode solution in c++ with problem explanations and optimized approa
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0216-combination-sum-iii](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0216-combination-sum-iii/) | Medium |
 | [0229-majority-element-ii](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0229-majority-element-ii/) | Medium |
 | [0989-add-to-array-form-of-integer](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0989-add-to-array-form-of-integer/) | Easy |
 ## Math
@@ -36,4 +37,8 @@ My daily Leetcode solution in c++ with problem explanations and optimized approa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0229-majority-element-ii](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0229-majority-element-ii/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0216-combination-sum-iii](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0216-combination-sum-iii/) | Medium |
 <!---LeetCode Topics End-->
