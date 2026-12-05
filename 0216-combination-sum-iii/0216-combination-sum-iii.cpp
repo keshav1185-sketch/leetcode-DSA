@@ -7,8 +7,10 @@ public:
             }
            if(sum>=n || x.size()>=k || i>9) return;
             x.push_back(i);
-           fun(i+1,k,n,x,sum+i,ans);
+            sum+=i;
+           fun(i+1,k,n,x,sum,ans);
              x.pop_back();
+              sum-=i;
          fun(i+1,k,n,x,sum,ans);
    }
     vector<vector<int>> combinationSum3(int k, int n) {
