@@ -41,4 +41,12 @@ My daily Leetcode solution in c++ with problem explanations and optimized approa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0216-combination-sum-iii](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0216-combination-sum-iii/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0024-swap-nodes-in-pairs/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0024-swap-nodes-in-pairs](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0024-swap-nodes-in-pairs/) | Medium |
 <!---LeetCode Topics End-->
