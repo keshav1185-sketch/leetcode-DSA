@@ -16,10 +16,12 @@ My daily Leetcode solution in c++ with problem explanations and optimized approa
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0680-valid-palindrome-ii](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0680-valid-palindrome-ii](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -49,4 +51,8 @@ My daily Leetcode solution in c++ with problem explanations and optimized approa
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0024-swap-nodes-in-pairs](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0024-swap-nodes-in-pairs/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0680-valid-palindrome-ii](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0680-valid-palindrome-ii/) | Easy |
 <!---LeetCode Topics End-->
