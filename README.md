@@ -6,6 +6,7 @@ My daily Leetcode solution in c++ with problem explanations and optimized approa
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0216-combination-sum-iii](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0216-combination-sum-iii/) | Medium |
 | [0229-majority-element-ii](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0229-majority-element-ii/) | Medium |
 | [0989-add-to-array-form-of-integer](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0989-add-to-array-form-of-integer/) | Easy |
@@ -16,6 +17,7 @@ My daily Leetcode solution in c++ with problem explanations and optimized approa
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0680-valid-palindrome-ii](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [3884-first-matching-character-from-both-ends](https://github.com/keshav1185-sketch/leetcode-DSA/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## String
