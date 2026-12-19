@@ -2,9 +2,7 @@ class Solution {
 public:
     string reverseWords(string s) {
     reverse(s.begin(),s.end());
-    s.erase(0, s.find_first_not_of(' '));
-     s.erase(s.find_last_not_of(' ') + 1);
-     s+=" ";
+    s+=" ";
      int n = s.size();
     int i=0;
     int j=0;
